@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-- [ ] Day 1
+- [x] [Day 1](day1.ua)
 - [ ] Day 2
 - [ ] Day 3
 - [ ] Day 4
