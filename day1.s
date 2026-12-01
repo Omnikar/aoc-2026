@@ -1,7 +1,7 @@
 # RISC-V assembly
 # Written to be run in Venus (https://venus.cs61c.org)
 
-# See line 127 for how to switch between part 1 and 2
+# See line 128 for how to switch between part 1 and 2
 
 .data
 input:
