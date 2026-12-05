@@ -22,3 +22,5 @@ Parse ← ≡°□⍚⍡(
 
 Part₁ ← /+◴/◇⊂⍚⌟₂(≡⌟₂(∧(◇PushButton∩⌞⊏)⊙⊓∩¤0)⧅⋅⋅1⊙°⊏)⇡4
 Part₂ ← ⊓/+⋅◌⍥⊸₂(◴♭≡⌞₂(≡⌟◇PushButton)⤚⋅⊙∘)∞ [0]
+
+⨬Part₁ Part₂ -₁⋕⊏₁ &args Parse
