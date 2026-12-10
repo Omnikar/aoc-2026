@@ -9,6 +9,6 @@
 - [x] [Day 7](day7.ua)
 - [x] [Day 8](day8.ua)
 - [x] [Day 9](day9.ua)
-- [x] [Day 10](day10-old.ua)
+- [x] [Day 10](day10.ua)
 - [ ] Day 11
 - [ ] Day 12
