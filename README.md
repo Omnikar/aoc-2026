@@ -11,4 +11,4 @@
 - [x] [Day 9](day9.ua)
 - [x] [Day 10](day10.ua)
 - [x] [Day 11](day11.ua)
-- [ ] Day 12
+- [x] [Day 12](day12.ua)
